@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MULTIMANIOBRAS SAC | Equipos de Izaje</title>
+
+<style>
+body {font-family: Arial; margin:0; background:#f4f4f4;}
+header {background:#0b2545; color:white; text-align:center; padding:20px;}
+nav {background:#13315c; text-align:center; padding:10px;}
+nav a {color:white; margin:0 10px; text-decoration:none;}
+.hero {background:#415a77; color:white; padding:40px; text-align:center;}
+.container {padding:20px;}
+.products {display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px;}
+.card {background:white; padding:15px; border-radius:10px; text-align:center;}
+button {background:#e63946; color:white; border:none; padding:10px;}
+footer {background:#0b2545; color:white; text-align:center; padding:15px;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>MULTIMANIOBRAS SAC</h1>
+<p>Equipos de Izaje Industrial en Perú</p>
+</header>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#productos">Productos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+<h2>Soluciones en Izaje</h2>
+<p>Calidad y seguridad para tus proyectos</p>
+</section>
+
+<div class="container">
+<h2 id="productos">Productos</h2>
+
+<div class="products">
+
+<div class="card">
+<h3>Eslingas</h3>
+<p>Alta resistencia</p>
+<button onclick="window.location.href='https://wa.me/51999999999'">Cotizar</button>
+</div>
+
+<div class="card">
+<h3>Grilletes</h3>
+<p>Seguridad garantizada</p>
+<button onclick="window.location.href='https://wa.me/51999999999'">Cotizar</button>
+</div>
+
+<div class="card">
+<h3>Cadenas</h3>
+<p>Uso industrial</p>
+<button onclick="window.location.href='https://wa.me/51999999999'">Cotizar</button>
+</div>
+
+</div>
+</div>
+
+<section id="contacto" class="hero">
+<h2>Contáctanos</h2>
+<p>Lima, Perú</p>
+<p>WhatsApp: +51 999 999 999</p>
+</section>
+
+<footer>
+<p>© 2026 MULTIMANIOBRAS SAC</p>
+</footer>
+
+</body>
+</html>
